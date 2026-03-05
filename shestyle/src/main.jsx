@@ -23,8 +23,8 @@ import EyeShadowPage from "./EyeShadow";
 import EyeLinerPage from "./EyeLinerPage";
 
 /* Tools */
-import ToolsPage from "./toolsPage";
-import FaceToolsPage from "./FacetoolsPage";
+import ToolsPage from "./ToolsPage";
+import FaceToolsPage from './FaceToolsPage';
 import EyeToolsPage from "./EyeToolsPage";
 import HairToolsPage from "./HairTools";
 
